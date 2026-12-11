@@ -2,7 +2,8 @@
 
 This is the repository's base extension of leisaac's ``LeRobotRecorderManager``.
 It adds the columns of three verification factors: the object position, the
-lighting and the object color; a further factor is appended here.
+lighting and the object color; optional force/torque and finger contact columns
+are appended when configured on ``env.cfg``.
 
 Every tracked object gets its own dataset column ``object_position.<name>``:
 float32 ``(3,)`` = ``[x, y, z]``, position relative to the env origin, metres.
@@ -51,6 +52,11 @@ if TYPE_CHECKING:
 OBJECT_POSITION_KEY_PREFIX = "object_position."
 OBJECT_POSITION_NAMES = ["x", "y", "z"]
 
+FORCE_TORQUE_KEY_PREFIX = "force_torque."
+FORCE_TORQUE_NAMES = ["fx", "fy", "fz", "tx", "ty", "tz"]
+CONTACT_FORCE_KEY = "contact_force.fingers"
+FINGER_CONTACT_NAMES = ["left_fx", "left_fy", "left_fz", "right_fx", "right_fy", "right_fz"]
+
 
 def object_position_features(object_names: list[str]) -> dict[str, dict]:
     """LeRobot feature specs for the ``object_position.<name>`` columns."""
@@ -62,6 +68,24 @@ def object_position_features(object_names: list[str]) -> dict[str, dict]:
         }
         for name in object_names
     }
+
+
+def force_torque_features(wrench_body: str | None, record_finger_contacts: bool) -> dict[str, dict]:
+    """LeRobot feature specs for optional wrist F/T wrench and finger contact force columns."""
+    features: dict[str, dict] = {}
+    if wrench_body:
+        features[f"{FORCE_TORQUE_KEY_PREFIX}{wrench_body}"] = {
+            "dtype": "float32",
+            "shape": (len(FORCE_TORQUE_NAMES),),
+            "names": list(FORCE_TORQUE_NAMES),
+        }
+    if record_finger_contacts:
+        features[CONTACT_FORCE_KEY] = {
+            "dtype": "float32",
+            "shape": (len(FINGER_CONTACT_NAMES),),
+            "names": list(FINGER_CONTACT_NAMES),
+        }
+    return features
 
 
 def object_positions_from_episode(episode_data: EpisodeData, dataset_features: dict) -> dict[str, np.ndarray]:
@@ -126,14 +150,46 @@ def _make_recorder_manager_class():
                 )
             self._light_names = list(getattr(env.cfg, "recorded_light_names", []))
             self._color_names = list(getattr(env.cfg, "object_references", {}))
+            self._wrench_body = getattr(env.cfg, "recorded_wrench_body", None)
+            self._contact_sensor_name = getattr(env.cfg, "recorded_contact_sensor", None)
+
+            self._wrench_body_id = None
+            if self._wrench_body:
+                body_ids, _ = env.scene["robot"].find_bodies(self._wrench_body)
+                if len(body_ids) != 1:
+                    raise ValueError(
+                        f"Expected 1 body matching recorded_wrench_body={self._wrench_body!r}, found {body_ids}."
+                    )
+                self._wrench_body_id = body_ids[0]
+
+            self._finger_body_ids = None
+            if self._contact_sensor_name:
+                if self._contact_sensor_name not in env.scene.sensors:
+                    raise ValueError(
+                        f"recorded_contact_sensor={self._contact_sensor_name!r} not found in env.scene.sensors: "
+                        f"{list(env.scene.sensors.keys())}"
+                    )
+                sensor = env.scene.sensors[self._contact_sensor_name]
+                left_ids, _ = sensor.find_bodies(".*leftfinger")
+                right_ids, _ = sensor.find_bodies(".*rightfinger")
+                if len(left_ids) != 1 or len(right_ids) != 1:
+                    raise ValueError(
+                        f"Contact sensor {self._contact_sensor_name!r} must match 1 leftfinger and 1 rightfinger, "
+                        f"found bodies: {sensor.body_names}"
+                    )
+                self._finger_body_ids = [left_ids[0], right_ids[0]]
+
             base_build = leisaac_recorder.build_feature_from_env
             light_names, color_names = self._light_names, self._color_names
+            wrench_body = self._wrench_body
+            record_contacts = self._contact_sensor_name is not None
 
             def build_with_factors(env, dataset_cfg):
                 features = base_build(env, dataset_cfg)
                 features.update(object_position_features(object_names))
                 features.update(lighting_features(light_names))
                 features.update(object_color_features(color_names))
+                features.update(force_torque_features(wrench_body, record_contacts))
                 # Append the feature specs of further verification factors here.
                 return features
 
@@ -148,10 +204,33 @@ def _make_recorder_manager_class():
             self._dataset_file_handler.get_num_episodes = lambda: dataset.meta.total_episodes
             self._buffers = EpisodeBuffers(dataset)
 
+        def _read_force_torque_batches(self, env) -> tuple[np.ndarray | None, np.ndarray | None]:
+            """Read batched wrist wrench and finger contact forces for all envs in one GPU transfer."""
+            wrench_batch = None
+            if self._wrench_body_id is not None:
+                robot = env.scene["robot"]
+                if hasattr(robot.data, "body_incoming_joint_wrench_b"):
+                    w = robot.data.body_incoming_joint_wrench_b[:, self._wrench_body_id]
+                else:
+                    w = robot.root_physx_view.get_link_incoming_joint_force()[:, self._wrench_body_id]
+                wrench_batch = w.detach().cpu().numpy().astype(np.float32)
+
+            contact_batch = None
+            if self._finger_body_ids is not None:
+                sensor = env.scene.sensors[self._contact_sensor_name]
+                f = sensor.data.net_forces_w[:, self._finger_body_ids, :].reshape(env.num_envs, 6)
+                contact_batch = f.detach().cpu().numpy().astype(np.float32)
+
+            return wrench_batch, contact_batch
+
         def record_post_step(self) -> None:
             """Add one frame per env to that env's episode buffer (after the first ``_skip_frames`` steps)."""
             RecorderManager.record_post_step(self)
             env = self._env
+            wrench_batch = contact_batch = None
+            if any(self._env_steps_record[i] + 1 > self._skip_frames for i in range(env.num_envs)):
+                wrench_batch, contact_batch = self._read_force_torque_batches(env)
+
             for env_id in range(env.num_envs):
                 self._env_steps_record[env_id] += 1
                 if self._env_steps_record[env_id] <= self._skip_frames:
@@ -159,6 +238,10 @@ def _make_recorder_manager_class():
                 frame = env.cfg.build_lerobot_frame(self._episodes[env_id], self._dataset_cfg)
                 # Values read from the scene and the episode's own task text, so the frame builder needs no env.
                 frame.update(scene_frame(env, self._light_names, self._color_names, env_id))
+                if wrench_batch is not None:
+                    frame[f"{FORCE_TORQUE_KEY_PREFIX}{self._wrench_body}"] = wrench_batch[env_id]
+                if contact_batch is not None:
+                    frame[CONTACT_FORCE_KEY] = contact_batch[env_id]
                 if hasattr(env.cfg, "task_text"):
                     frame["task"] = env.cfg.task_text(env, env_id)
                 self._buffers.add_frame(env_id, frame)

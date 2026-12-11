@@ -22,6 +22,8 @@ from simulator.tasks.template.single_arm_franka_cfg import (
     SingleArmFrankaTerminationsCfg,
 )
 
+from isaaclab.sensors import ContactSensorCfg
+
 DINING_OBJECTS_ROOT = ASSETS_ROOT / "scenes" / "dining_room" / "objects"
 
 # kujiale dining_table_0000 (light wood, convexDecomposition colliders, self-contained).
@@ -89,6 +91,12 @@ class CutleryArrangementSceneCfg(SingleArmFrankaTaskSceneCfg):
             mass_props=MassPropertiesCfg(mass=0.1),
         ),
         init_state=RigidObjectCfg.InitialStateCfg(pos=(7.1, 3.0, 0.75), rot=(1.0, 0.0, 0.0, 0.0)),
+    )
+
+    finger_contact_forces: ContactSensorCfg = ContactSensorCfg(
+    prim_path="{ENV_REGEX_NS}/Robot/panda_(left|right)finger",
+    update_period=0.0,
+    history_length=1,
     )
 
 
@@ -184,6 +192,8 @@ class CutleryArrangementEnvCfg(SingleArmFrankaTaskEnvCfg):
             "panda_finger_joint1": 0.04,
             "panda_finger_joint2": 0.04,
         }
+        # Enable PhysX contact reporting on Franka links (required by ContactSensorCfg)
+        self.scene.robot.spawn.activate_contact_sensors = True
 
         parse_usd_and_create_subassets(DINING_ROOM_USD_PATH, self)
 
