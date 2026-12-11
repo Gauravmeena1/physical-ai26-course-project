@@ -13,7 +13,7 @@ from leisaac.utils.general_assets import parse_usd_and_create_subassets
 from leisaac.utils.domain_randomization import domain_randomization, randomize_object_uniform
 from simulator import ASSETS_ROOT
 from simulator.assets.scenes.dining_room import DINING_ROOM_CFG, DINING_ROOM_USD_PATH
-from simulator.utils.domain_randomization import choose_object_reference_forms, randomize_light_conditions
+from simulator.utils.domain_randomization import choose_object_reference_forms, randomize_light_conditions, randomize_objects_apart
 
 from simulator.tasks.template.single_arm_franka_cfg import (
     SingleArmFrankaObservationsCfg,
@@ -150,7 +150,7 @@ class CutleryArrangementEnvCfg(SingleArmFrankaTaskEnvCfg):
         "fork": {"name": "fork", "color": "pink object"},
         "knife": {"name": "knife", "color": "orange object"},
     }
-    reference_weights: dict[str, float] = {"name": 0.99, "color": 0.01}
+    reference_weights: dict[str, float] = {"name": 0.5, "color": 0.5}
     task_description_template: str = "place the {fork} on the left and the {knife} on the right of the plate."
 
     def __post_init__(self) -> None:
@@ -190,30 +190,23 @@ class CutleryArrangementEnvCfg(SingleArmFrankaTaskEnvCfg):
         domain_randomization(
             self,
             random_options=[
-                randomize_object_uniform(
-                    "knife",
-                    pose_range={
-                        "x": (-0.05, 0.05),
-                        "y": (-0.05, 0.05),
-                        "z": (0.0, 0.0),
+                randomize_objects_apart(
+                    pose_ranges={
+                        
+                        "knife": {"x": (0.10, 0.30), "y": (0.00, 0.15), "z": (0.0, 0.0)},
+                        "fork": {"x": (-0.20, 0.00), "y": (0.05, 0.20), "z": (0.0, 0.0)},
                     },
+                    min_distance=0.11,
                 ),
-                randomize_object_uniform(
-                    "fork",
-                    pose_range={
-                        "x": (0.02, 0.05),
-                        "y": (0.02, 0.05),
-                        "z": (0.0, 0.0),
-                    },
-                ),
+
                 # The scene's RectLight, the light the evaluation files randomize. Choose the ranges your data
                 # should cover; the evaluation files use intensity 2500-8000 and 3000-6500 K.
                 randomize_light_conditions(
                     "rect_light",
-                    intensity_range=(4500.0, 5500.0),
+                    intensity_range=(2500.0, 7500.0),
                     color_variation=0.0,
                     textures=[],
-                    color_temperature_range=(5300.0, 5900.0),
+                    color_temperature_range=(2700.0, 6500.0),
                 ),
                 choose_object_reference_forms(self.reference_weights),
             ],
