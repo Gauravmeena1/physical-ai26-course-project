@@ -160,6 +160,8 @@ class CutleryArrangementEnvCfg(SingleArmFrankaTaskEnvCfg):
     }
     reference_weights: dict[str, float] = {"name": 0.5, "color": 0.5}
     task_description_template: str = "place the {fork} on the left and the {knife} on the right of the plate."
+    recorded_wrench_body: str = "panda_hand"
+    recorded_contact_sensor: str = "finger_contact_forces"
 
     def __post_init__(self) -> None:
         super().__post_init__()
@@ -192,6 +194,8 @@ class CutleryArrangementEnvCfg(SingleArmFrankaTaskEnvCfg):
             "panda_finger_joint1": 0.04,
             "panda_finger_joint2": 0.04,
         }
+
+        self.scene.finger_contact_forces.prim_path = f"{self.scene.robot.prim_path}/panda_(left|right)finger"
         # Enable PhysX contact reporting on Franka links (required by ContactSensorCfg)
         self.scene.robot.spawn.activate_contact_sensors = True
 
