@@ -40,7 +40,7 @@ spec:fork_requirement a cp:ObjectPositionRequirement ;
 
     # Minimum number of episodes whose initial position of this object falls
     # inside each cell. Whole number, e.g. 2.
-    cp:minEpisodesPerCell "TODO" .
+    cp:minEpisodesPerCell 3 .
 
 spec:fork a cp:TaskObject ;
     # Must match the dataset column name object_position.fork.
@@ -51,13 +51,13 @@ spec:fork_area a cp:AreaConfiguration ;
 
     # Rectangle your data should cover: where this object may start.
     # Numbers, e.g. 8.80 (not quoted).
-    cp:areaXMin "TODO" ; cp:areaXMax "TODO" ;
-    cp:areaYMin "TODO" ; cp:areaYMax "TODO" .
+    cp:areaXMin 6.90 ; cp:areaXMax 7.10 ;
+    cp:areaYMin 3.05 ; cp:areaYMax 3.20 .
 
 spec:fork_grid a cp:CoverageGrid ;
     # Number of cells along x (width) and along y (height).
     # Cell width = (areaXMax - areaXMin) / numCellW. Whole numbers, e.g. 3.
-    cp:numCellW "TODO" ; cp:numCellH "TODO" .
+    cp:numCellW 3 ; cp:numCellH 3 .
 # --- END OBJECT ---
 
 # --- BEGIN OBJECT ---
@@ -69,7 +69,7 @@ spec:knife_requirement a cp:ObjectPositionRequirement ;
 
     # Minimum number of episodes whose initial position of this object falls
     # inside each cell. Whole number, e.g. 2.
-    cp:minEpisodesPerCell "TODO" .
+    cp:minEpisodesPerCell 3 .
 
 spec:knife a cp:TaskObject ;
     # Must match the dataset column name object_position.knife.
@@ -80,11 +80,11 @@ spec:knife_area a cp:AreaConfiguration ;
 
     # Rectangle your data should cover: where this object may start.
     # Numbers, e.g. 8.80 (not quoted).
-    cp:areaXMin "TODO" ; cp:areaXMax "TODO" ;
-    cp:areaYMin "TODO" ; cp:areaYMax "TODO" .
+    cp:areaXMin 6.90 ; cp:areaXMax 7.10 ;
+    cp:areaYMin 3.05 ; cp:areaYMax 3.20 .
 
 spec:knife_grid a cp:CoverageGrid ;
     # Number of cells along x (width) and along y (height).
     # Cell width = (areaXMax - areaXMin) / numCellW. Whole numbers, e.g. 3.
-    cp:numCellW "TODO" ; cp:numCellH "TODO" .
+    cp:numCellW 3 ; cp:numCellH 3 .
 # --- END OBJECT ---
