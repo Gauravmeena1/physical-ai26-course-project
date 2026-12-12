@@ -35,13 +35,13 @@ spec:rect_light_requirement a cp:LightingRequirement ;
     cp:lightName "rect_light" ;
 
     # Ranges your data should cover. Numbers, e.g. 2500.0 (not quoted).
-    cp:intensityMin "TODO" ; cp:intensityMax "TODO" ;
-    cp:colorTemperatureMin "TODO" ; cp:colorTemperatureMax "TODO" ;
+    cp:intensityMin 2500.0 ; cp:intensityMax 7500.0 ;
+    cp:colorTemperatureMin 2700.0 ; cp:colorTemperatureMax 6500.0 ;
 
     # Number of bins along each range. Whole numbers, e.g. 3.
-    cp:numBinsIntensity "TODO" ; cp:numBinsColorTemperature "TODO" ;
+    cp:numBinsIntensity 2 ; cp:numBinsColorTemperature 3 ;
 
     # Minimum number of episodes in each (intensity, temperature) cell.
     # Whole number, e.g. 2.
-    cp:minEpisodesPerCell "TODO" .
+    cp:minEpisodesPerCell 3 .
 # --- END LIGHT ---

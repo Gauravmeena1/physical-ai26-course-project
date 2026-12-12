@@ -42,7 +42,7 @@ spec:fork_reference_requirement a cp:ColorReferenceRequirement ;
     # Minimum number of episodes per reference (each reference below needs at
     # least this many to be "seen"). Whole number, e.g. 10. To give one
     # reference its own minimum, add cp:minEpisodesPerReference to it.
-    cp:minEpisodesPerReference "TODO" .
+    cp:minEpisodesPerReference 25 .
 
 spec:fork_reference_object a cp:TaskObject ;
     # Must match the task configuration's object_references key and the
@@ -72,7 +72,7 @@ spec:knife_reference_requirement a cp:ColorReferenceRequirement ;
     # Minimum number of episodes per reference (each reference below needs at
     # least this many to be "seen"). Whole number, e.g. 10. To give one
     # reference its own minimum, add cp:minEpisodesPerReference to it.
-    cp:minEpisodesPerReference "TODO" .
+    cp:minEpisodesPerReference 25 .
 
 spec:knife_reference_object a cp:TaskObject ;
     # Must match the task configuration's object_references key and the
