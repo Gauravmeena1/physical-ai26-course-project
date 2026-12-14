@@ -36,16 +36,38 @@ All settings are environment variables at the top of [train_act.sh](train_act.sh
 | Learning rate | 1e-5 (LeRobot ACT default) | |
 | W&B | offline during training, synced afterwards | |
 
-Machine: Brev `massedcompute_L40` (1x L40 48 GB, 14 CPUs), $1.07/h. Speed about 6.7 steps/s, GPU-bound
-(data loading 0.006 s/step), so 100k steps take about 4 h 10 min (about $4.5).
+Machine: Brev `massedcompute_L40` (1x L40 48 GB, 14 CPUs), $1.07/h. Speed 6.6-6.7 steps/s, GPU-bound
+(data loading 0.006 s/step). The run took 4 h 11 min (07:56-12:08 UTC, 14 Dec); with setup, upload and checks
+the machine ran about 4 h 50 min, about $5.2. A 200-step test on the same 74 episodes ran first.
 
-Training loss (L1 + KL):
+Training loss (L1 + KL, logged every 200 steps). No error, warning or NaN in the log; the gradient norm
+stays around 1.9 at the end.
 
-| Step | 5k | 10k | 20k | 30k | 40k | 50k | 60k |
-|---|---|---|---|---|---|---|---|
-| Loss | 0.182 | 0.081 | 0.050 | 0.041 | 0.036 | 0.032 | 0.030 |
+| Step | 10k | 20k | 30k | 40k | 50k | 60k | 70k | 80k | 90k | 100k |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Loss | 0.081 | 0.050 | 0.041 | 0.036 | 0.032 | 0.030 | 0.029 | 0.027 | 0.025 | 0.024 |
 
-The checkpoints will be uploaded to the Hugging Face Hub at `malocs15/act_cutlery_v1`.
+![ACT v1 training loss](results/loss_act_v1.png)
+
+Data: [results/loss_act_v1.csv](results/loss_act_v1.csv). W&B run: project `cutlery-g9`, run `swh8vw8l`.
+
+The loss falls fast during the first 10k steps (about 1.5 epochs), then decreases slowly without going back up.
+This is the training loss only; rollout decides whether 100k is better than an earlier checkpoint.
+
+Note for the report: with `--dataset.episodes`, LeRobot 0.4.4 keeps the normalization statistics of the whole
+dataset, so the mean/std of state and action come from all 87 episodes, not only the 74 trained on. The 13
+extra episodes move these statistics very little.
+
+### Checkpoints
+
+Hugging Face: [malocs15/act_cutlery_v1](https://huggingface.co/malocs15/act_cutlery_v1), commit
+`cbe826a4818a1963311c89499e3d724f7c074acc`.
+
+- repository root: final checkpoint (step 100k), a `pretrained_model` folder for `rollout.py`;
+- `checkpoints/<step>/` for 010000 ... 100000: the intermediate checkpoints.
+
+All files were checked against the training machine (SHA-256), and the downloaded model loads the same way
+`rollout.py` loads it.
 
 ## Rollout
 
@@ -53,9 +75,14 @@ Use the current `main`: the upstream fix of 13 Dec sets the joint damping to 10 
 the state machine used while recording our dataset. An older checkout evaluates under different dynamics.
 
 ```bash
+git pull
+hf download malocs15/act_cutlery_v1 --repo-type model --local-dir checkpoints/act_cutlery_v1
 python scripts/rollout.py --task=eval/cutlery_arrangement_eval.py --policy_type=lerobot-act \
-  --policy_checkpoint_path=<path>/pretrained_model --device=cuda --enable_cameras --eval_rounds=50 --headless
+  --policy_checkpoint_path=checkpoints/act_cutlery_v1 --device=cuda --enable_cameras --eval_rounds=50 --headless
 ```
+
+For an intermediate checkpoint, use `--policy_checkpoint_path=checkpoints/act_cutlery_v1/checkpoints/050000`.
+Keep `--seed` at its default (42) to compare checkpoints on the same episodes.
 
 `--policy_action_horizon` (for example 20 or 50 instead of 100) changes how many actions run open loop
 between two inferences and can be tried without retraining.
