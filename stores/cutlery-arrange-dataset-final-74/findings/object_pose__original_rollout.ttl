@@ -1,0 +1,2583 @@
+@prefix cp: <http://taica.course/cp/ontology#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose> a cp:Comparison ;
+    cp:hasPlacement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/0/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/0/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/1/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/1/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/10/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/10/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/11/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/11/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/12/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/12/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/13/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/13/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/14/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/14/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/15/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/15/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/16/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/16/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/17/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/17/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/18/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/18/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/19/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/19/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/2/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/2/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/20/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/20/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/21/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/21/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/22/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/22/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/23/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/23/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/24/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/24/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/25/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/25/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/26/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/26/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/27/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/27/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/28/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/28/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/29/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/29/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/3/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/3/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/30/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/30/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/31/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/31/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/32/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/32/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/33/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/33/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/34/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/34/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/35/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/35/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/36/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/36/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/37/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/37/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/38/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/38/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/39/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/39/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/4/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/4/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/40/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/40/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/41/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/41/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/42/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/42/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/43/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/43/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/44/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/44/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/45/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/45/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/46/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/46/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/47/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/47/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/48/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/48/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/49/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/49/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/5/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/5/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/6/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/6/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/7/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/7/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/8/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/8/knife>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/9/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/9/knife> ;
+    cp:inDistributionRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9> ;
+    cp:ofRollout <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout> ;
+    cp:ofSpec <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose> ;
+    cp:runsInDistribution "50"^^xsd:nonNegativeInteger ;
+    cp:verifiedAt "2026-12-17T10:02:23+00:00"^^xsd:dateTime .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout> a cp:Rollout ;
+    cp:checkpoint "checkpoints/act_cutlery_v1" ;
+    cp:evalFile "eval/cutlery_arrangement_eval.py" ;
+    cp:evalSha256 "2c2ad6fb6992191412cba1bcb79f7595c2c5705fd716261453fa216f7d160664" ;
+    cp:hasDataset <http://taica.course/cp/data/cutlery-arrange-dataset-final-74> ;
+    cp:hasFixedObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/fixed/plate> ;
+    cp:hasRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9> ;
+    cp:ingestedAt "2026-12-17T10:02:23+00:00"^^xsd:dateTime ;
+    cp:name "original_rollout" ;
+    cp:seed 42 ;
+    cp:sourcePath "/mnt/home/sufengdian/nj/physical-ai26-course-project/rollout/results/act_v1/final/original_rollout.jsonl" ;
+    cp:sourceSha256 "3a9bf69f5fd08a7ab9262752074ab0bdd79c84ae927537f85da2ad67d4b0a574" ;
+    cp:successEpisodes "36"^^xsd:nonNegativeInteger ;
+    cp:task "Public-CutleryArrangement-Eval-v0" ;
+    cp:totalEpisodes "50"^^xsd:nonNegativeInteger .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/0/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/0/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/1/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/1/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/10/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/10/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/11/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/11/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/12/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/12/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/13/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/13/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/14/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/14/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/15/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/15/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/16/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/16/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/17/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/17/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/18/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/18/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/19/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/19/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/2/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/2/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/20/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/20/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/21/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/21/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/22/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/22/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/23/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/23/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/24/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/24/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/25/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/25/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/26/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/26/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/27/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/27/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/28/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/28/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/29/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/29/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/3/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/3/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/30/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/30/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/31/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/31/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/32/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/32/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/33/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/33/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/34/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/34/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/35/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/35/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/36/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/36/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/37/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/37/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/38/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/38/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/39/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/39/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/4/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/4/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/40/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/40/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/41/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/41/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/42/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/42/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/43/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/43/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/44/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/44/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/45/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/45/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/46/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/46/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/47/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/1> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/47/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/48/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/48/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/49/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/49/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/5/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/5/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/6/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 0 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/2> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/6/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/7/fork> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/7/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/4> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/8/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/8/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/9/fork> a cp:RunPlacement ;
+    cp:cellI 2 ;
+    cp:cellJ 1 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_grid/cell/5> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/fork_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/comparison/object_pose/placement/9/knife> a cp:RunPlacement ;
+    cp:cellI 1 ;
+    cp:cellJ 2 ;
+    cp:covered true ;
+    cp:inCell <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_grid/cell/7> ;
+    cp:ofRequirement <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/spec/object_pose/knife_requirement> ;
+    cp:ofRun <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9> .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/fixed/plate> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/fixed/plate/position> ;
+    cp:name "plate" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/fixed/plate/position> a cp:Position ;
+    cp:positionX 7.0 ;
+    cp:positionY 2.9 ;
+    cp:positionZ 0.74416 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4118.9375 ;
+    cp:lightIntensity 5595.907715 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0/object/fork/position> a cp:Position ;
+    cp:positionX 7.087571 ;
+    cp:positionY 3.034143 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0/object/knife/position> a cp:Position ;
+    cp:positionX 6.973134 ;
+    cp:positionY 3.193828 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4577.705566 ;
+    cp:lightIntensity 3393.666504 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1/object/fork/position> a cp:Position ;
+    cp:positionX 7.034936 ;
+    cp:positionY 3.042793 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1/object/knife/position> a cp:Position ;
+    cp:positionX 6.950272 ;
+    cp:positionY 3.123691 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6148.633301 ;
+    cp:lightIntensity 4813.10498 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10/object/fork/position> a cp:Position ;
+    cp:positionX 7.091704 ;
+    cp:positionY 3.096352 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10/object/knife/position> a cp:Position ;
+    cp:positionX 6.943467 ;
+    cp:positionY 3.192146 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4690.274414 ;
+    cp:lightIntensity 4061.318848 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11/object/fork/position> a cp:Position ;
+    cp:positionX 7.006774 ;
+    cp:positionY 3.037013 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11/object/knife/position> a cp:Position ;
+    cp:positionX 6.991439 ;
+    cp:positionY 3.129049 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3679.859131 ;
+    cp:lightIntensity 4970.695801 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12/object/fork/position> a cp:Position ;
+    cp:positionX 7.066407 ;
+    cp:positionY 3.042447 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12/object/knife/position> a cp:Position ;
+    cp:positionX 6.932252 ;
+    cp:positionY 3.164363 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3475.447021 ;
+    cp:lightIntensity 5057.231445 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13/object/fork/position> a cp:Position ;
+    cp:positionX 7.027681 ;
+    cp:positionY 3.032892 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13/object/knife/position> a cp:Position ;
+    cp:positionX 6.925637 ;
+    cp:positionY 3.195157 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3135.521973 ;
+    cp:lightIntensity 5057.607422 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14/object/fork/position> a cp:Position ;
+    cp:positionX 7.083741 ;
+    cp:positionY 3.040266 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14/object/knife/position> a cp:Position ;
+    cp:positionX 6.966946 ;
+    cp:positionY 3.195267 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5590.890625 ;
+    cp:lightIntensity 6312.094238 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15/object/fork/position> a cp:Position ;
+    cp:positionX 7.038282 ;
+    cp:positionY 3.007042 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15/object/knife/position> a cp:Position ;
+    cp:positionX 6.905083 ;
+    cp:positionY 3.189909 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4343.288574 ;
+    cp:lightIntensity 5931.773926 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16/object/fork/position> a cp:Position ;
+    cp:positionX 7.056318 ;
+    cp:positionY 3.03578 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16/object/knife/position> a cp:Position ;
+    cp:positionX 6.940193 ;
+    cp:positionY 3.160769 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6260.116699 ;
+    cp:lightIntensity 7075.107422 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17/object/fork/position> a cp:Position ;
+    cp:positionX 7.071022 ;
+    cp:positionY 3.079583 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17/object/knife/position> a cp:Position ;
+    cp:positionX 6.934421 ;
+    cp:positionY 3.18905 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5851.77002 ;
+    cp:lightIntensity 4999.665039 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18/object/fork/position> a cp:Position ;
+    cp:positionX 7.073736 ;
+    cp:positionY 3.053092 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18/object/knife/position> a cp:Position ;
+    cp:positionX 6.979318 ;
+    cp:positionY 3.10934 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4125.237305 ;
+    cp:lightIntensity 4757.367676 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19/object/fork/position> a cp:Position ;
+    cp:positionX 7.037038 ;
+    cp:positionY 3.04262 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19/object/knife/position> a cp:Position ;
+    cp:positionX 6.989514 ;
+    cp:positionY 3.165702 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3261.107422 ;
+    cp:lightIntensity 4085.52832 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2/object/fork/position> a cp:Position ;
+    cp:positionX 7.069612 ;
+    cp:positionY 3.09956 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2/object/knife/position> a cp:Position ;
+    cp:positionX 6.97732 ;
+    cp:positionY 3.119011 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5443.527344 ;
+    cp:lightIntensity 7521.020996 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20/object/fork/position> a cp:Position ;
+    cp:positionX 7.085665 ;
+    cp:positionY 3.019354 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20/object/knife/position> a cp:Position ;
+    cp:positionX 6.903782 ;
+    cp:positionY 3.133149 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4349.84082 ;
+    cp:lightIntensity 3255.826416 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21/object/fork/position> a cp:Position ;
+    cp:positionX 7.010777 ;
+    cp:positionY 3.016519 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21/object/knife/position> a cp:Position ;
+    cp:positionX 6.975545 ;
+    cp:positionY 3.155917 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5309.854004 ;
+    cp:lightIntensity 6921.458496 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22/object/fork/position> a cp:Position ;
+    cp:positionX 7.007272 ;
+    cp:positionY 3.01207 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22/object/knife/position> a cp:Position ;
+    cp:positionX 6.909724 ;
+    cp:positionY 3.179149 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4579.107422 ;
+    cp:lightIntensity 6303.046875 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23/object/fork/position> a cp:Position ;
+    cp:positionX 7.036256 ;
+    cp:positionY 3.074414 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23/object/knife/position> a cp:Position ;
+    cp:positionX 6.980698 ;
+    cp:positionY 3.163316 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5275.134766 ;
+    cp:lightIntensity 4973.254395 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24/object/fork/position> a cp:Position ;
+    cp:positionX 7.000012 ;
+    cp:positionY 3.034597 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24/object/knife/position> a cp:Position ;
+    cp:positionX 6.925916 ;
+    cp:positionY 3.183249 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5406.773926 ;
+    cp:lightIntensity 6878.831055 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25/object/fork/position> a cp:Position ;
+    cp:positionX 7.016623 ;
+    cp:positionY 3.01132 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25/object/knife/position> a cp:Position ;
+    cp:positionX 6.902734 ;
+    cp:positionY 3.191648 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5725.37207 ;
+    cp:lightIntensity 3413.627686 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26/object/fork/position> a cp:Position ;
+    cp:positionX 7.045665 ;
+    cp:positionY 3.08435 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26/object/knife/position> a cp:Position ;
+    cp:positionX 6.996443 ;
+    cp:positionY 3.180097 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3108.181152 ;
+    cp:lightIntensity 5197.259766 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27/object/fork/position> a cp:Position ;
+    cp:positionX 7.076633 ;
+    cp:positionY 3.016301 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27/object/knife/position> a cp:Position ;
+    cp:positionX 6.91628 ;
+    cp:positionY 3.105607 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5220.29248 ;
+    cp:lightIntensity 3151.12793 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28/object/fork/position> a cp:Position ;
+    cp:positionX 7.096835 ;
+    cp:positionY 3.074583 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28/object/knife/position> a cp:Position ;
+    cp:positionX 6.909218 ;
+    cp:positionY 3.181807 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3723.956543 ;
+    cp:lightIntensity 7526.079102 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29/object/fork/position> a cp:Position ;
+    cp:positionX 7.01553 ;
+    cp:positionY 3.010123 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29/object/knife/position> a cp:Position ;
+    cp:positionX 6.938579 ;
+    cp:positionY 3.134151 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4759.900879 ;
+    cp:lightIntensity 2637.27832 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3/object/fork/position> a cp:Position ;
+    cp:positionX 7.073855 ;
+    cp:positionY 3.070505 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3/object/knife/position> a cp:Position ;
+    cp:positionX 6.907328 ;
+    cp:positionY 3.124657 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3373.457031 ;
+    cp:lightIntensity 7030.600098 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30/object/fork/position> a cp:Position ;
+    cp:positionX 7.014872 ;
+    cp:positionY 3.034039 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30/object/knife/position> a cp:Position ;
+    cp:positionX 6.974122 ;
+    cp:positionY 3.127188 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6113.622559 ;
+    cp:lightIntensity 4580.481934 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31/object/fork/position> a cp:Position ;
+    cp:positionX 7.054235 ;
+    cp:positionY 3.026833 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31/object/knife/position> a cp:Position ;
+    cp:positionX 6.920477 ;
+    cp:positionY 3.104121 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5624.878906 ;
+    cp:lightIntensity 5524.516602 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32/object/fork/position> a cp:Position ;
+    cp:positionX 7.004706 ;
+    cp:positionY 3.041694 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32/object/knife/position> a cp:Position ;
+    cp:positionX 6.920506 ;
+    cp:positionY 3.193517 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3238.675781 ;
+    cp:lightIntensity 5398.327148 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33/object/fork/position> a cp:Position ;
+    cp:positionX 7.075036 ;
+    cp:positionY 3.092201 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33/object/knife/position> a cp:Position ;
+    cp:positionX 6.975199 ;
+    cp:positionY 3.158643 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3194.318604 ;
+    cp:lightIntensity 3768.920166 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34/object/fork/position> a cp:Position ;
+    cp:positionX 7.025635 ;
+    cp:positionY 3.074251 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34/object/knife/position> a cp:Position ;
+    cp:positionX 6.912951 ;
+    cp:positionY 3.16622 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3548.554199 ;
+    cp:lightIntensity 7175.378418 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35/object/fork/position> a cp:Position ;
+    cp:positionX 7.066583 ;
+    cp:positionY 3.018866 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35/object/knife/position> a cp:Position ;
+    cp:positionX 6.927808 ;
+    cp:positionY 3.136855 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3709.908447 ;
+    cp:lightIntensity 4782.561035 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36/object/fork/position> a cp:Position ;
+    cp:positionX 7.005239 ;
+    cp:positionY 3.044151 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36/object/knife/position> a cp:Position ;
+    cp:positionX 6.974126 ;
+    cp:positionY 3.175422 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3538.130371 ;
+    cp:lightIntensity 4634.25293 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37/object/fork/position> a cp:Position ;
+    cp:positionX 7.017363 ;
+    cp:positionY 3.08666 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37/object/knife/position> a cp:Position ;
+    cp:positionX 6.941633 ;
+    cp:positionY 3.125973 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3489.763672 ;
+    cp:lightIntensity 4078.213379 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38/object/fork/position> a cp:Position ;
+    cp:positionX 7.074771 ;
+    cp:positionY 3.020552 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38/object/knife/position> a cp:Position ;
+    cp:positionX 6.963996 ;
+    cp:positionY 3.16107 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3249.320557 ;
+    cp:lightIntensity 4537.461426 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39/object/fork/position> a cp:Position ;
+    cp:positionX 7.023242 ;
+    cp:positionY 3.023938 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39/object/knife/position> a cp:Position ;
+    cp:positionX 6.903002 ;
+    cp:positionY 3.119465 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3047.526123 ;
+    cp:lightIntensity 7874.29834 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4/object/fork/position> a cp:Position ;
+    cp:positionX 7.003233 ;
+    cp:positionY 3.02045 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4/object/knife/position> a cp:Position ;
+    cp:positionX 6.960453 ;
+    cp:positionY 3.110363 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4352.478027 ;
+    cp:lightIntensity 6917.58252 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40/object/fork/position> a cp:Position ;
+    cp:positionX 7.075349 ;
+    cp:positionY 3.079237 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40/object/knife/position> a cp:Position ;
+    cp:positionX 6.986907 ;
+    cp:positionY 3.164419 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4201.104492 ;
+    cp:lightIntensity 6441.546387 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41/object/fork/position> a cp:Position ;
+    cp:positionX 7.078317 ;
+    cp:positionY 3.076041 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41/object/knife/position> a cp:Position ;
+    cp:positionX 6.968004 ;
+    cp:positionY 3.120274 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3525.73999 ;
+    cp:lightIntensity 2660.681152 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42/object/fork/position> a cp:Position ;
+    cp:positionX 7.04953 ;
+    cp:positionY 3.006764 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42/object/knife/position> a cp:Position ;
+    cp:positionX 6.923135 ;
+    cp:positionY 3.115109 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4806.680176 ;
+    cp:lightIntensity 4362.932617 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43/object/fork/position> a cp:Position ;
+    cp:positionX 7.079225 ;
+    cp:positionY 3.05681 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43/object/knife/position> a cp:Position ;
+    cp:positionX 6.902994 ;
+    cp:positionY 3.172894 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4119.429199 ;
+    cp:lightIntensity 4419.325195 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44/object/fork/position> a cp:Position ;
+    cp:positionX 7.076307 ;
+    cp:positionY 3.014833 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44/object/knife/position> a cp:Position ;
+    cp:positionX 6.921617 ;
+    cp:positionY 3.143582 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5790.569824 ;
+    cp:lightIntensity 5964.56543 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45/object/fork/position> a cp:Position ;
+    cp:positionX 7.060935 ;
+    cp:positionY 3.076614 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45/object/knife/position> a cp:Position ;
+    cp:positionX 6.997845 ;
+    cp:positionY 3.129724 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6116.647949 ;
+    cp:lightIntensity 4671.010254 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46/object/fork/position> a cp:Position ;
+    cp:positionX 7.014129 ;
+    cp:positionY 3.059601 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46/object/knife/position> a cp:Position ;
+    cp:positionX 6.936064 ;
+    cp:positionY 3.107479 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4951.992188 ;
+    cp:lightIntensity 7239.947754 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47/object/fork/position> a cp:Position ;
+    cp:positionX 7.024451 ;
+    cp:positionY 3.026985 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47/object/knife/position> a cp:Position ;
+    cp:positionX 6.951236 ;
+    cp:positionY 3.186201 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3763.079834 ;
+    cp:lightIntensity 2565.190674 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48/object/fork/position> a cp:Position ;
+    cp:positionX 7.039515 ;
+    cp:positionY 3.043172 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48/object/knife/position> a cp:Position ;
+    cp:positionX 6.925404 ;
+    cp:positionY 3.145563 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3559.65625 ;
+    cp:lightIntensity 5938.08252 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49/object/fork/position> a cp:Position ;
+    cp:positionX 7.088295 ;
+    cp:positionY 3.019807 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49/object/knife/position> a cp:Position ;
+    cp:positionX 6.929711 ;
+    cp:positionY 3.110312 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 4297.09668 ;
+    cp:lightIntensity 4332.29834 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5/object/fork/position> a cp:Position ;
+    cp:positionX 7.030522 ;
+    cp:positionY 3.089172 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5/object/knife/position> a cp:Position ;
+    cp:positionX 6.932193 ;
+    cp:positionY 3.15342 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 5577.363281 ;
+    cp:lightIntensity 6014.674805 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6/object/fork/position> a cp:Position ;
+    cp:positionX 7.073112 ;
+    cp:positionY 3.008283 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6/object/knife/position> a cp:Position ;
+    cp:positionX 6.957086 ;
+    cp:positionY 3.183333 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3674.047363 ;
+    cp:lightIntensity 7519.77832 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7/object/fork/position> a cp:Position ;
+    cp:positionX 7.012432 ;
+    cp:positionY 3.063029 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7/object/knife/position> a cp:Position ;
+    cp:positionX 6.914889 ;
+    cp:positionY 3.111808 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 6441.556641 ;
+    cp:lightIntensity 3753.570068 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8/object/fork/position> a cp:Position ;
+    cp:positionX 7.048896 ;
+    cp:positionY 3.078022 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8/object/knife/position> a cp:Position ;
+    cp:positionX 6.969083 ;
+    cp:positionY 3.164391 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9/light/rect_light> a cp:LightCondition ;
+    cp:colorTemperature 3639.138184 ;
+    cp:lightIntensity 4062.007324 ;
+    cp:name "rect_light" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9/object/fork> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9/object/fork/position> ;
+    cp:name "fork" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9/object/fork/position> a cp:Position ;
+    cp:positionX 7.052787 ;
+    cp:positionY 3.082215 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9/object/knife> a cp:TaskObject ;
+    cp:hasPosition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9/object/knife/position> ;
+    cp:name "knife" .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9/object/knife/position> a cp:Position ;
+    cp:positionX 6.977393 ;
+    cp:positionY 3.18915 ;
+    cp:positionZ 0.75 .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/0/object/knife> ;
+    cp:index "0"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/1/object/knife> ;
+    cp:index "1"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/10/object/knife> ;
+    cp:index "10"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/11/object/knife> ;
+    cp:index "11"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/12/object/knife> ;
+    cp:index "12"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/13/object/knife> ;
+    cp:index "13"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/14/object/knife> ;
+    cp:index "14"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/15/object/knife> ;
+    cp:index "15"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/16/object/knife> ;
+    cp:index "16"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/17/object/knife> ;
+    cp:index "17"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/18/object/knife> ;
+    cp:index "18"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/19/object/knife> ;
+    cp:index "19"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/2/object/knife> ;
+    cp:index "2"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/20/object/knife> ;
+    cp:index "20"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/21/object/knife> ;
+    cp:index "21"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/22/object/knife> ;
+    cp:index "22"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/23/object/knife> ;
+    cp:index "23"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/24/object/knife> ;
+    cp:index "24"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/25/object/knife> ;
+    cp:index "25"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/26/object/knife> ;
+    cp:index "26"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/27/object/knife> ;
+    cp:index "27"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/28/object/knife> ;
+    cp:index "28"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/29/object/knife> ;
+    cp:index "29"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/3/object/knife> ;
+    cp:index "3"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/30/object/knife> ;
+    cp:index "30"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/31/object/knife> ;
+    cp:index "31"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/32/object/knife> ;
+    cp:index "32"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/33/object/knife> ;
+    cp:index "33"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/34/object/knife> ;
+    cp:index "34"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/35/object/knife> ;
+    cp:index "35"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/36/object/knife> ;
+    cp:index "36"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/37/object/knife> ;
+    cp:index "37"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/38/object/knife> ;
+    cp:index "38"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/39/object/knife> ;
+    cp:index "39"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/4/object/knife> ;
+    cp:index "4"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/40/object/knife> ;
+    cp:index "40"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/41/object/knife> ;
+    cp:index "41"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/42/object/knife> ;
+    cp:index "42"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/43/object/knife> ;
+    cp:index "43"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/44/object/knife> ;
+    cp:index "44"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/45/object/knife> ;
+    cp:index "45"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/46/object/knife> ;
+    cp:index "46"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/47/object/knife> ;
+    cp:index "47"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/48/object/knife> ;
+    cp:index "48"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/49/object/knife> ;
+    cp:index "49"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/5/object/knife> ;
+    cp:index "5"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/6/object/knife> ;
+    cp:index "6"^^xsd:nonNegativeInteger ;
+    cp:status "failed" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/7/object/knife> ;
+    cp:index "7"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the pink object on the left and the orange object on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/8/object/knife> ;
+    cp:index "8"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
+<http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9> a cp:Run ;
+    cp:hasLightCondition <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9/light/rect_light> ;
+    cp:hasTaskObject <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9/object/fork>,
+        <http://taica.course/cp/data/cutlery-arrange-dataset-final-74/rollout/original_rollout/run/9/object/knife> ;
+    cp:index "9"^^xsd:nonNegativeInteger ;
+    cp:status "succeeded" ;
+    cp:taskDescription "place the fork on the left and the knife on the right of the plate." .
+
