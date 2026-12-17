@@ -159,8 +159,13 @@ parser.add_argument(
 )
 
 
+parser.add_argument("--trajectory_dir")
+parser.add_argument("--trajectory_stride", type=int, choices=(1, 2), default=1)
+parser.add_argument("--image_stride", type=int, default=0)
 AppLauncher.add_app_launcher_args(parser)
 args_cli = parser.parse_args()
+if args_cli.trajectory_dir and args_cli.num_envs != 1:
+    parser.error("Trajectory capture requires one environment")
 
 app_launcher = AppLauncher(vars(args_cli))
 simulation_app = app_launcher.app
@@ -652,6 +657,13 @@ def main():
         rollout_log = open_rollout_log(env_cfg, task_id, env)
     print("[rollout] env.reset() returned", flush=True)
 
+    capture = None
+    if args_cli.trajectory_dir:
+        import sys
+        sys.path.insert(0, str(_Path(__file__).resolve().parents[1]))
+        from rollout.trajectory import Capture
+        capture = Capture(args_cli, FRANKA_JOINT_NAMES)
+
     def instructions():
         """The task text per env after a reset: --policy_language_instruction for all, or each env's own text."""
         if args_cli.policy_language_instruction is not None:
@@ -724,6 +736,8 @@ def main():
                 else language_instruction
             )
         policy.reset()
+        if capture:
+            capture.begin(episodes_done)
         controller.reset()
         done_mask = torch.zeros(num_envs, dtype=torch.bool, device=env.device)
         success_mask = torch.zeros(num_envs, dtype=torch.bool, device=env.device)
@@ -742,6 +756,8 @@ def main():
                     obs_dict["policy"], language_instruction
                 )
                 actions = policy.get_action(policy_obs_dict).to(env.device)
+                if capture:
+                    capture.sample(env, policy_obs_dict, actions)
                 obs_dict, _, reset_terminated, reset_time_outs, _ = env.step(actions)
 
                 newly_done = (reset_terminated | reset_time_outs) & ~done_mask
@@ -758,6 +774,8 @@ def main():
             instruction = language_instruction[e] if isinstance(language_instruction, list) else language_instruction
             rollout_log.write_episode(episodes_done + e, status, round_factors[e], instruction)
         rollout_log.flush()
+        if capture:
+            capture.finish(status)
 
         round_success = int(success_mask[:batch].sum().item())
         success_count += round_success

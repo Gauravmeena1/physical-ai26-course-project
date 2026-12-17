@@ -1,0 +1,23 @@
+{
+  "model": "malocs15/act_cutlery_v1",
+  "revision": "cbe826a4818a1963311c89499e3d724f7c074acc",
+  "model_dir": "checkpoints/act_cutlery_v1",
+  "eval_file": "eval/cutlery_arrangement_eval.py",
+  "eval_sha256": "2c2ad6fb6992191412cba1bcb79f7595c2c5705fd716261453fa216f7d160664",
+  "timeout_s": 40,
+  "horizon": 100,
+  "stages": {
+    "smoke": {"seed": 45, "episodes": 3},
+    "stage_1": {"seed": 43, "episodes": 5},
+    "stage_2": {"seed": 44, "episodes": 10},
+    "final": {"seed": 42, "episodes": 50},
+    "illustrative": {"seed": 45, "episodes": 3}
+  },
+  "stage_1_steps": [20000, 40000, 60000, 80000, 100000],
+  "trajectory_stride": 1,
+  "image_stride": 30,
+  "backup_interval": 5,
+  "max_minutes": 180,
+  "cleanup_s": 300,
+  "contingency": 1.2
+}
