@@ -1,0 +1,4 @@
+episode,success,fork_x,fork_y,knife_x,knife_y,intensity,temperature,instruction
+0,0,7.034150123596191,3.0591492652893066,6.973543167114258,3.112380266189575,5474.0458984375,4074.263671875,place the pink object on the left and the orange object on the right of the plate.
+1,1,7.033632755279541,3.0711231231689453,6.908746719360352,3.113011121749878,6470.05712890625,4304.884765625,place the fork on the left and the knife on the right of the plate.
+2,1,7.059606552124023,3.0212526321411133,6.9716339111328125,3.107964515686035,6014.35107421875,6388.33740234375,place the pink object on the left and the orange object on the right of the plate.
