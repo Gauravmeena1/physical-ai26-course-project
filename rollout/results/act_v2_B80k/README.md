@@ -44,13 +44,37 @@ The knife rose more than 10 cm before the first open command in 46/50 v1 episode
 
 Only **2 of 74** v1 demonstrations started with **both** utensils inside their respective [public reset rectangles](../../../eval/cutlery_arrangement_eval.py). All 39 retained round-2 demonstrations did, bringing B to **41 of 157**. The median distance from a public start to its closest demonstration fell from **7.04 to 3.44 cm** across the four coordinates (fork X, fork Y, knife X, knife Y). For fork XY alone it fell from **3.44 to 0.80 cm**.
 
-The maximum training knife Y stayed at 3.1668 m. The new examples only reached 3.1513 m. A plausible explanation is that B learned a more reliable return to the fork from many similar layouts, even when the initial knife was farther away than any training example. The reduction in fork overshoots supports this interpretation. The data cannot establish exactly which visual cues the policy used.
+### Why success rose from 8/17 to 16/17 beyond the training range
+
+The maximum training knife Y stayed at 3.1668 m. The new demonstrations reached only 3.1513 m. On the 17 public starts beyond that shared training maximum, the knife was **0.61–2.85 cm farther away** along Y. This is a small extrapolation in one coordinate, with the same utensils, cameras and table.
+
+**Most of the improvement came after the knife pickup.** V1 already lifted the knife on 14 of these starts. Its largest problem was returning to the fork, which accounted for five of the eight recoveries (62.5%). Two recoveries came from missed knife lifts and one from a displaced knife.
+
+| Measurement on far-knife starts | v1 | B80k |
+|---|---:|---:|
+| Knife lifted more than 10 cm before first open | 14/17 | 17/17 |
+| Median absolute gripper-to-knife Y offset at first close, all 17 starts | 2.48 cm | 2.43 cm |
+| Median absolute gripper-to-fork Y offset at second close, 14 starts where both lifted the knife | 4.44 cm | 0.86 cm |
+
+The knife Y offsets changed little, but the **height at closure** changed on all three v1 misses. In episodes 13, 24 and 32, the gripper was 1.55–1.56 cm above the knife at the first close command with v1 and 0.56 cm above it with B80k. Closing lower may have helped B80k tolerate a horizontal offset. It lifted the knife in all three and completed episodes 24 and 32. Episode 13 still failed after the plate shifted.
+
+**The surrounding layouts became more familiar.** For 16 of these 17 starts, the closest combined placement in B's training set came from the new demonstrations. The largest reduction in distance for an individual utensil was at the fork.
+
+| Median distance to the nearest demonstration across these 17 starts | v1 (74 demos) | B (157 demos) |
+|---|---:|---:|
+| Fork XY | 2.91 cm | 0.81 cm |
+| Knife XY | 5.09 cm | 4.09 cm |
+| Both utensils, four coordinates | 8.14 cm | 5.25 cm |
+
+ACT receives fresh images and joint state after each 100-action chunk. More examples of similar fork positions may have helped B80k adjust its return to the fork even after an unfamiliar knife reach. Lower knife releases may also have made the scene more predictable for the next grasp. The trajectories show better fork alignment, but they cannot tell us which visual cues the policy used or whether lower releases helped that alignment.
 
 ### How much credit goes to mixing old and new data?
 
 Run A trained on the 83 new demonstrations alone. On the separate seed-46 screen, A100k scored 20/24 and B80k scored 23/24. B won four starts that A missed and lost one that A passed. On seed 44, A scored 12/12 and B scored 11/12. These small screens support selecting B80k, but give limited evidence for how much the old demonstrations contributed. Neither screen is included in the seed-42 result.
 
-The comparison cannot separate the effects of more examples, different placements, lower releases and checkpoint selection. V1 had lower training loss (0.024 versus 0.030 at the evaluated steps), but the losses measure fit to different datasets. A useful controlled test would compare both runs at the same step, then vary placement coverage and release height independently while holding the demonstration count fixed.
+At the evaluated checkpoints, v1 had seen roughly 15 passes through its training frames and B80k about 5.5 (steps × batch size ÷ training frames). Seeing a wider variety of examples with fewer repeats might have reduced overfitting. Training loss alone cannot establish that, since the losses (0.024 for v1 and 0.030 for B80k) measure fit to different datasets.
+
+The comparison cannot separate the effects of more examples, different placements, lower releases and checkpoint selection. A useful controlled test would compare both runs at the same step, then vary placement coverage and release height independently while holding the demonstration count fixed.
 
 <details>
 <summary>Measurement details and limits</summary>
