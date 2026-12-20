@@ -1,0 +1,14 @@
+{
+  "successes": 47,
+  "episodes": 50,
+  "rate": 0.94,
+  "wilson95": [
+    0.8378290831116221,
+    0.9793850296510255
+  ],
+  "capture_gaps": [],
+  "png_count": 406,
+  "seed": 42,
+  "checkpoint": "malocs15/act_cutlery_v2b/checkpoints/080000",
+  "revision": "45086475039746077059f7b6f30a444d97e5d432"
+}
