@@ -1,0 +1,79 @@
+Store   : outputs/b80k-final-seed42/stores/train157
+Spec    : object_pose
+Rollout : original_rollout  (eval/cutlery_arrangement_eval.py, seed 42)
+Runs    : 50 finished, 47 succeeded
+
+[fork] your area x=6.600..7.250 y=2.950..3.200, cell 0.2167 x 0.08333, 3x3 cells, >= 3 episodes each
+  covered: 4/4 sampled cells, 50/50 runs (100%)
+  success: 47/50 covered vs 0/0 not covered
+
+[knife] your area x=6.600..7.250 y=2.950..3.200, cell 0.2167 x 0.08333, 3x3 cells, >= 3 episodes each
+  covered: 2/2 sampled cells, 50/50 runs (100%)
+  success: 47/50 covered vs 0/0 not covered
+
+In distribution (covered on every axis: object_pose): 50/50 runs (100%)
+  success 47/50 in distribution vs 0/0 outside
+
+
+RESULT: the dataset covers every rollout run
+
+================================================================================
+
+Store   : outputs/b80k-final-seed42/stores/train157
+Spec    : image_augmentation
+Rollout : original_rollout  (eval/cutlery_arrangement_eval.py, seed 42)
+Runs    : 50 finished, 47 succeeded
+
+[rect_light] intensity=2500..8000  temperature=2700..6500 K, 2x3 cells, >= 3 episodes each
+  covered: 50/50 runs (100%)
+  success: 47/50 covered vs 0/0 not covered
+
+In distribution (covered on every axis: image_augmentation): 50/50 runs (100%)
+  success 47/50 in distribution vs 0/0 outside
+
+
+RESULT: the dataset covers every rollout run
+
+================================================================================
+
+Store   : outputs/b80k-final-seed42/stores/train157
+Spec    : object_property
+Rollout : original_rollout  (eval/cutlery_arrangement_eval.py, seed 42)
+Runs    : 50 finished, 47 succeeded
+
+[fork] per reference: dataset episodes / needed, seen or unseen, rollout successes / runs
+  "fork" (name)                   79 / 25   seen    23/24
+  "pink object" (color)           78 / 25   seen    24/26
+  (unrecognized)                            -       0/0
+  covered: 50/50 runs (100%)
+  success: 47/50 seen vs 0/0 unseen or unrecognized references
+
+[knife] per reference: dataset episodes / needed, seen or unseen, rollout successes / runs
+  "knife" (name)                  79 / 25   seen    23/24
+  "orange object" (color)         78 / 25   seen    24/26
+  (unrecognized)                            -       0/0
+  covered: 50/50 runs (100%)
+  success: 47/50 seen vs 0/0 unseen or unrecognized references
+
+In distribution (covered on every axis: object_property): 50/50 runs (100%)
+  success 47/50 in distribution vs 0/0 outside
+
+
+RESULT: the dataset covers every rollout run
+
+================================================================================
+
+COMBINED (all spec files together)
+Rollout : original_rollout
+Specs   : object_pose, image_augmentation, object_property
+
+In distribution on every axis (object_pose, image_augmentation, object_property): 50/50 runs (100%)
+  success 47/50 in distribution vs 0/0 outside
+
+RESULT: the dataset covers every rollout run on every axis
+
+Findings written to outputs/b80k-final-seed42/stores/train157/findings/
+Figures written to outputs/b80k-final-seed42/stores/train157/figures/compare/ (3):
+  outputs/b80k-final-seed42/stores/train157/figures/compare/object_pose__original_rollout__fork.png
+  outputs/b80k-final-seed42/stores/train157/figures/compare/object_pose__original_rollout__knife.png
+  outputs/b80k-final-seed42/stores/train157/figures/compare/image_augmentation__original_rollout__rect_light.png

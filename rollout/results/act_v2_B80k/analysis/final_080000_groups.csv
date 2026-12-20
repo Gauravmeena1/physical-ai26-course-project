@@ -1,0 +1,29 @@
+axis,group,succeeded,failed
+fork,"2,1",21,1
+knife,"1,2",39,3
+joint,"2,1/1,2",20,1
+instruction,place the fork on the left and the knife on the right of the plate.,23,1
+intensity,5,8,1
+temperature,4,14,0
+covered,True,47,3
+instruction,place the pink object on the left and the orange object on the right of the plate.,24,2
+intensity,3,6,0
+intensity,4,15,2
+temperature,3,17,3
+intensity,2,3,0
+fork,"1,0",6,2
+knife,"1,1",8,0
+joint,"1,0/1,1",1,0
+intensity,7,8,0
+fork,"1,1",10,0
+joint,"1,1/1,2",8,0
+fork,"2,0",10,0
+joint,"2,0/1,2",6,0
+intensity,6,7,0
+temperature,5,11,0
+joint,"1,1/1,1",2,0
+temperature,6,5,0
+failed_knife_outside_pretermination,True,0,3
+joint,"1,0/1,2",5,2
+joint,"2,1/1,1",1,0
+joint,"2,0/1,1",4,0

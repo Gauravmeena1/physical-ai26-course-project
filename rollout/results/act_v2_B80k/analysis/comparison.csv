@@ -1,0 +1,2 @@
+stage,seed,step,loss,successes,episodes,rate,low,high,capture_gaps
+final,42,80000,0.03,47,50,0.94,0.8378290831116221,0.9793850296510255,[]
